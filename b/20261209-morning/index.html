@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>🌅 모닝 브리프 · 2026.12.09(수) 07:00</title>
+<meta property="og:title" content="🌅 모닝 브리프 · 12/09(수) 07:00">
+<meta property="og:description" content="나스닥 0.84%↑, 소프트웨어 반등에도 반도체 약세">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>:root{
+  --bg:#F2F4F6; --card:#FFFFFF; --text:#191F28; --muted:#6B7684; --line:#E5E8EB; --chip:#F2F4F6;
+  --up:#F04452; --down:#3182F6; --flat:#8B95A1; --accent:#3182F6; --accent-weak:rgba(49,130,246,.10);
+  --shadow:0 1px 2px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#101113; --card:#1B1D22; --text:#E8EAED; --muted:#9AA0A6; --line:#2C2F36; --chip:#24272D;
+    --up:#FF5A66; --down:#4C94FF; --accent:#4C94FF; --accent-weak:rgba(76,148,255,.14); --shadow:none; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  font-size:15px;line-height:1.6;letter-spacing:-0.01em;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:640px;margin:0 auto;padding:0 14px 40px}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.nav .in{max-width:640px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:9px 14px;scrollbar-width:none}
+.nav .in::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;font-size:13px;font-weight:600;color:var(--muted);background:var(--chip);padding:6px 11px;border-radius:999px}
+.hero{padding:22px 4px 14px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--accent);
+  background:var(--accent-weak);padding:5px 10px;border-radius:999px}
+.mood{margin-left:6px;font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.mood.on{color:var(--up)} .mood.off{color:var(--down)}
+h1{font-size:23px;line-height:1.38;margin:12px 0 6px;letter-spacing:-0.025em;font-weight:800}
+.meta{font-size:13px;color:var(--muted)}
+.card{background:var(--card);border-radius:18px;padding:18px 16px;margin:12px 0;box-shadow:var(--shadow)}
+.card h2{font-size:17px;margin:0 0 12px;letter-spacing:-0.02em;font-weight:800;display:flex;align-items:center;gap:6px}
+.card h3{font-size:15px;margin:16px 0 6px;font-weight:700}
+.tldr ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.tldr li{counter-increment:n;position:relative;padding:0 0 10px 30px;font-size:15.5px;line-height:1.55}
+.tldr li:last-child{padding-bottom:0}
+.tldr li::before{content:counter(n);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:7px;
+  background:var(--accent);color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (min-width:520px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{background:var(--chip);border-radius:14px;padding:11px 12px}
+.tile .n{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .v{font-size:17px;font-weight:800;letter-spacing:-0.02em;margin-top:1px;white-space:nowrap}
+.tile .c{font-size:13px;font-weight:700}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+.prose p{margin:0 0 10px} .prose p:last-child{margin:0}
+.chart{margin:4px 0 18px} .chart:last-child{margin-bottom:0}
+.chart .t{font-size:14.5px;font-weight:700;margin-bottom:6px}
+.chart img{width:100%;height:auto;display:block}
+.chart .cap{font-size:12px;color:var(--muted);margin-top:4px}
+.list{margin:0;padding:0;list-style:none}
+.list li{padding:11px 0;border-top:1px solid var(--line)}
+.list li:first-child{border-top:0;padding-top:2px}
+.list .tt{font-weight:700;font-size:14.5px;line-height:1.45}
+.list .sub{font-size:12.5px;color:var(--muted);margin-top:3px}
+.list .why{font-size:13.5px;margin-top:4px}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--chip);color:var(--muted);margin-right:4px;vertical-align:1px}
+.pill.up{color:var(--up)} .pill.down{color:var(--down)}
+details{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-size:13.5px;font-weight:700;color:var(--muted);padding:4px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:" ▾"}
+details[open] summary::after{content:" ▴"}
+.watch li{display:flex;gap:10px;align-items:flex-start}
+.watch .tm{flex:0 0 auto;font-size:12.5px;font-weight:800;color:var(--accent);background:var(--accent-weak);border-radius:7px;padding:2px 7px;margin-top:1px}
+.foot{font-size:12px;color:var(--muted);padding:8px 6px 0;line-height:1.6}
+.foot ul{padding-left:16px;margin:6px 0}
+.btn{display:block;text-align:center;font-weight:800;background:var(--accent);color:#fff;border-radius:14px;padding:13px;margin:14px 0 4px}
+.arch li a{display:block;color:var(--text)}
+.arch .d{font-size:12.5px;color:var(--muted)}
+.arch .h{font-weight:700;font-size:15px;line-height:1.45;margin-top:2px}
+.latest{border:2px solid var(--accent)}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="in">
+  <a href="#summary">요약</a><a href="#tiles">지표</a><a href="#view">해석</a><a href="#charts">차트</a>
+  <a href="#analyst">애널리스트</a><a href="#news">뉴스</a>
+  <a href="#schedule">일정</a><a href="#watch">체크</a>
+  <a href="../../">지난 브리프</a>
+</div></nav>
+<main class="wrap">
+  <header class="hero">
+    <span class="badge">🌅 모닝 브리프</span>
+    <span class="mood ">중립</span>
+    <h1>나스닥 0.84%↑, 소프트웨어 반등에도 반도체 약세</h1>
+    <div class="meta">2026.12.09(수) 07:00 KST · 미국장 마감 · 국내장 개장 전</div>
+  </header>
+
+  <section class="card tldr" id="summary">
+    <h2>✅ 핵심 요약</h2>
+    <ol><li>MS +3.99%·팔란티어 +3.86% 반등에 나스닥 +0.84%, S&amp;P500 +0.48%.</li><li>필라델피아 반도체 -0.65%, 마이크론 -1.91%로 기술주 반등과 엇갈림.</li><li>코스피 전일 +2.00%, EWY +1.65%에도 원/달러는 1,318.2원(+0.17%).</li><li>10일 04:00 FOMC 금리 결정·점도표, 이어 미 증시 장후 브로드컴 실적.</li></ol>
+  </section>
+
+  <section class="card" id="tiles">
+    <h2>📊 주요 지표</h2>
+    <div class="tiles">
+    
+      <div class="tile"><div class="n">S&amp;P 500</div><div class="v">7,257.08</div>
+        <div class="c up">▲0.48%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">나스닥</div><div class="v">24,026.11</div>
+        <div class="c up">▲0.84%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">다우</div><div class="v">50,738.80</div>
+        <div class="c up">▲0.63%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">필라델피아 반도체</div><div class="v">8,933.82</div>
+        <div class="c down">▼0.65%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">VIX</div><div class="v">21.83</div>
+        <div class="c down">▼6.15%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">미국 10년물</div><div class="v">5.004%</div>
+        <div class="c flat">–0.00%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">원/달러</div><div class="v">1,318.2</div>
+        <div class="c up">▲0.17%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">달러인덱스</div><div class="v">104.73</div>
+        <div class="c up">▲0.09%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">WTI</div><div class="v">$82.28</div>
+        <div class="c up">▲0.85%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">금</div><div class="v">$3,782</div>
+        <div class="c down">▼0.07%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">비트코인</div><div class="v">$47,414</div>
+        <div class="c up">▲0.02%</div>
+        
+      </div>
+    
+      <div class="tile"><div class="n">EWY(한국 ETF)</div><div class="v">$146.53</div>
+        <div class="c up">▲1.65%</div>
+        
+      </div>
+    
+    </div>
+  </section>
+
+  <section class="card prose" id="view">
+    <h2>🧭 시장 해석</h2>
+    <p>AI 투자 수익성 우려로 밀렸던 기술주에 저가 매수세가 들어오며 뉴욕 3대 지수가 반등했다. MS·팔란티어가 올랐지만 엔비디아·AMD·마이크론은 하락했다. 러셀2000도 -0.32%여서 상승세가 시장 전반으로 퍼지진 않았다.</p><p>전일 코스피 +2.00%·코스닥 +3.15%에 이어 EWY도 +1.65% 올랐다. 다만 원/달러가 1,318.2원으로 오르고 미국 메모리주가 약세를 보여, 국내 반도체 대형주에 매수세가 이어질지는 별개다. 개장 후 외국인 수급과 원/달러 방향이 관건이다.</p>
+    
+      <h3>반도체, 지수 반등에서 소외</h3>
+      <p>필라델피아 반도체지수는 최근 5거래일간 9.61% 하락했다. 시놉시스가 실적 발표 뒤 시간외에서 6.49% 올랐지만 정규장 메모리 약세와는 구분할 필요가 있다. 브로드컴의 AI 칩 수요 전망이 다음 확인 지점이다.</p>
+    
+      <h3>FOMC는 금리 경로가 관건</h3>
+      <p>캘린더상 정책금리 상단 예상은 4.25%(이전 4.00%)다. 미국 10년물이 5.004%인 가운데, 인상 여부와 함께 점도표와 기자회견이 추가 인상 가능성을 얼마나 열어두는지가 관건이다.</p>
+    
+  </section>
+
+  <section class="card" id="charts">
+    <h2>📈 차트</h2>
+    
+    <figure class="chart" style="margin-left:0;margin-right:0">
+      <div class="t">미국 주요 지수 등락률</div>
+      <picture>
+        <source srcset="img/indices.dark.png" media="(prefers-color-scheme: dark)">
+        <img src="img/indices.light.png" alt="미국 주요 지수 등락률" loading="lazy">
+      </picture>
+      <div class="cap">2026-12-08 미국 정규장 종가 기준 · EWY는 코스피 선행 지표로 참고</div>
+    </figure>
+    
+    <figure class="chart" style="margin-left:0;margin-right:0">
+      <div class="t">미국 빅테크·대형주 히트맵</div>
+      <picture>
+        <source srcset="img/heatmap.dark.png" media="(prefers-color-scheme: dark)">
+        <img src="img/heatmap.light.png" alt="미국 빅테크·대형주 히트맵" loading="lazy">
+      </picture>
+      <div class="cap">타일 크기 = 시가총액, 색 = 등락률 (빨강 상승 · 파랑 하락)</div>
+    </figure>
+    
+    <figure class="chart" style="margin-left:0;margin-right:0">
+      <div class="t">미국 섹터 ETF 등락률</div>
+      <picture>
+        <source srcset="img/sectors.dark.png" media="(prefers-color-scheme: dark)">
+        <img src="img/sectors.light.png" alt="미국 섹터 ETF 등락률" loading="lazy">
+      </picture>
+      <div class="cap">SPDR 섹터 ETF + 반도체(SMH)</div>
+    </figure>
+    
+    <figure class="chart" style="margin-left:0;margin-right:0">
+      <div class="t">금리·환율·원자재 (3개월)</div>
+      <picture>
+        <source srcset="img/macro.dark.png" media="(prefers-color-scheme: dark)">
+        <img src="img/macro.light.png" alt="금리·환율·원자재 (3개월)" loading="lazy">
+      </picture>
+      <div class="cap">우측 상단 = 전일 대비</div>
+    </figure>
+    
+    <figure class="chart" style="margin-left:0;margin-right:0">
+      <div class="t">3개월 추세 비교 (시작=100)</div>
+      <picture>
+        <source srcset="img/trend.dark.png" media="(prefers-color-scheme: dark)">
+        <img src="img/trend.light.png" alt="3개월 추세 비교 (시작=100)" loading="lazy">
+      </picture>
+      <div class="cap">미국 vs 한국 지수 흐름</div>
+    </figure>
+    
+  </section>
+
+  
+  <section class="card" id="analyst">
+    <h2>🏦 애널리스트 · 리서치</h2>
+    
+    <ul class="list">
+      
+      <li><div class="tt">NVDA — UBS 목표가 $220→$170 하향</div>
+        <div class="why">매수 의견은 유지했지만 목표가는 낮췄다. 아거스와 씨티도 목표가를 하향했다.</div></li>
+      
+      <li><div class="tt">MU — 스티펄 목표가 $1,500→$1,000 하향</div>
+        <div class="why">매수 의견은 유지했지만 목표가를 낮췄다. 국내 메모리주와 함께 볼 변수다.</div></li>
+      
+      <li><div class="tt">MSFT — 타이그리스 목표가 $690→$710 상향</div>
+        <div class="why">매수 의견을 유지했다. 이날 MS는 반도체주 약세와 달리 상승했다.</div></li>
+      
+      <li><div class="tt">TSLA — BNP파리바, 중립→시장수익률 하회</div>
+        <div class="why">시장수익률을 밑돌 것이라는 의견으로 낮추고 목표가도 $420에서 $268로 내렸다.</div></li>
+      
+    </ul>
+    
+    
+    <details ><summary>미국 대형주 의견·목표가 변경 18건 (Yahoo)</summary>
+      <ul class="list">
+      
+        <li><div class="tt"><span class="pill down">의견 하향</span>TSLA · BNP Paribas</div>
+          <div class="sub">Neutral → Underperform · 목표가 $420 → $268 · 12/09 03:01 KST</div></li>
+      
+        <li><div class="tt"><span class="pill ">신규 커버</span>AMZN · Stifel</div>
+          <div class="sub">Buy · 목표가 $325 · 12/08 21:50 KST</div></li>
+      
+        <li><div class="tt"><span class="pill ">신규 커버</span>GOOGL · Stifel</div>
+          <div class="sub">Hold · 목표가 $185 · 12/08 22:17 KST</div></li>
+      
+        <li><div class="tt"><span class="pill ">신규 커버</span>META · Stifel</div>
+          <div class="sub">Buy · 목표가 $765 · 12/08 22:35 KST</div></li>
+      
+        <li><div class="tt"><span class="pill ">신규 커버</span>NFLX · Stifel</div>
+          <div class="sub">Hold · 목표가 $65 · 12/08 22:48 KST</div></li>
+      
+        <li><div class="tt"><span class="pill up">목표가 상향</span>ABBV · Evercore ISI Group</div>
+          <div class="sub">Outperform · 목표가 $260 → $300 · 12/09 01:10 KST</div></li>
+      
+        <li><div class="tt"><span class="pill down">목표가 하향</span>BAC · Wells Fargo</div>
+          <div class="sub">Overweight · 목표가 $64 → $58 · 12/09 00:10 KST</div></li>
+      
+        <li><div class="tt"><span class="pill down">목표가 하향</span>COST · Evercore ISI Group</div>
+          <div class="sub">Outperform · 목표가 $1,200 → $1,170 · 12/09 01:11 KST</div></li>
+      
+        <li><div class="tt"><span class="pill down">목표가 하향</span>JPM · Wells Fargo</div>
+          <div class="sub">Overweight · 목표가 $390 → $385 · 12/09 00:22 KST</div></li>
+      
+        <li><div class="tt"><span class="pill up">목표가 상향</span>LLY · JP Morgan</div>
+          <div class="sub">Overweight · 목표가 $1,650 → $1,750 · 12/09 02:15 KST</div></li>
+      
+        <li><div class="tt"><span class="pill up">목표가 상향</span>LLY · TD Cowen</div>
+          <div class="sub">Buy · 목표가 $1,250 → $1,700 · 12/09 01:04 KST</div></li>
+      
+        <li><div class="tt"><span class="pill up">목표가 상향</span>MSFT · Tigress Financial</div>
+          <div class="sub">Buy · 목표가 $690 → $710 · 12/09 00:51 KST</div></li>
+      
+        <li><div class="tt"><span class="pill down">목표가 하향</span>MU · Stifel</div>
+          <div class="sub">Buy · 목표가 $1,500 → $1,000 · 12/09 02:32 KST</div></li>
+      
+        <li><div class="tt"><span class="pill down">목표가 하향</span>NVDA · Argus Research</div>
+          <div class="sub">Buy · 목표가 $220 → $175 · 12/08 23:50 KST</div></li>
+      
+        <li><div class="tt"><span class="pill down">목표가 하향</span>NVDA · UBS</div>
+          <div class="sub">Buy · 목표가 $220 → $170 · 12/08 04:16 KST</div></li>
+      
+        <li><div class="tt"><span class="pill down">목표가 하향</span>NVDA · Citigroup</div>
+          <div class="sub">Buy · 목표가 $240 → $190 · 12/08 03:44 KST</div></li>
+      
+        <li><div class="tt"><span class="pill down">목표가 하향</span>ORCL · Citigroup</div>
+          <div class="sub">Buy · 목표가 $330 → $270 · 12/09 04:05 KST</div></li>
+      
+        <li><div class="tt"><span class="pill down">목표가 하향</span>ORCL · RBC Capital</div>
+          <div class="sub">Sector Perform · 목표가 $165 → $100 · 12/08 22:41 KST</div></li>
+      
+      </ul>
+    </details>
+    
+    
+    <details><summary>국내 종목분석 리포트 10건 (네이버 리서치)</summary>
+      <ul class="list">
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98677" target="_blank" rel="noopener">F&amp;F — 테일러메이드 관련 코멘트 - 이제는 F&amp;F의 시간</a></div>
+          <div class="sub">한화투자증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98676" target="_blank" rel="noopener">E1 — 중동 영향은 3분기를 끝으로 해소</a></div>
+          <div class="sub">하나증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98675" target="_blank" rel="noopener">SK텔레콤 — 업사이드 리스크가 훨씬 더 큰 시점</a></div>
+          <div class="sub">하나증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98674" target="_blank" rel="noopener">포스코인터내셔널 — 인니팜, 꾸준히 벌고 더 커진다</a></div>
+          <div class="sub">유안타증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98673" target="_blank" rel="noopener">NHN — AI 브레이크다운</a></div>
+          <div class="sub">키움증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98672" target="_blank" rel="noopener">제이피아이헬스케어 — 3분기 실적 악화. 중국 수요 증가는 긍정적</a></div>
+          <div class="sub">키움증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98671" target="_blank" rel="noopener">아스플로 — 반도체 증설 사이클 수혜 지속 전망</a></div>
+          <div class="sub">키움증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98670" target="_blank" rel="noopener">신세계 — 실적 가시성 확보가 중요</a></div>
+          <div class="sub">키움증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98669" target="_blank" rel="noopener">NHN KCP — 인터넷 중소형주 탑픽</a></div>
+          <div class="sub">키움증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/company/98668" target="_blank" rel="noopener">미트박스 — 직수입과 대량거래로 넓힌 외형</a></div>
+          <div class="sub">미래에셋증권 · 2026-12-08</div></li>
+      
+      </ul>
+    </details>
+    
+    <details><summary>국내 투자전략 리포트 8건 (네이버 리서치)</summary>
+      <ul class="list">
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/invest/41104" target="_blank" rel="noopener">2027 Outlook #5 (해설판) Show Me the Money</a></div>
+          <div class="sub">메리츠증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/invest/41103" target="_blank" rel="noopener">2027 Outlook #4 (해설판) 신흥국 전망: isolation</a></div>
+          <div class="sub">메리츠증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/invest/41102" target="_blank" rel="noopener">주간 금리·환율 전망</a></div>
+          <div class="sub">대신증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/invest/41101" target="_blank" rel="noopener">AI 악재와 사이버 보안 이슈 혼재, 방향성 탐색 국면</a></div>
+          <div class="sub">대신증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/invest/41100" target="_blank" rel="noopener">도전받는 AI Capex 치킨게임 논리</a></div>
+          <div class="sub">신한투자증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/invest/41099" target="_blank" rel="noopener">[2027년 연간전망] Peak And Beyond</a></div>
+          <div class="sub">유진투자증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/invest/41098" target="_blank" rel="noopener">양자에서 보안, 전력망까지 인프라 테마에 주목</a></div>
+          <div class="sub">유진투자증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/invest/41097" target="_blank" rel="noopener">[ETF Spectrum] CES는 예고편, 본편은 개막 후부터</a></div>
+          <div class="sub">유안타증권 · 2026-12-08</div></li>
+      
+      </ul>
+    </details>
+    
+    <details><summary>국내 시황정보 리포트 8건 (네이버 리서치)</summary>
+      <ul class="list">
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/market/38444" target="_blank" rel="noopener">마켓레이더 - AI CapEx 노이즈 확산, 20일선에서 시험받는 반등 (12월 8일)</a></div>
+          <div class="sub">신한투자증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/market/38443" target="_blank" rel="noopener">미국 BIS 규제: 또 한번 중국 AI 국산화 가속화의 계기</a></div>
+          <div class="sub">메리츠증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/market/38442" target="_blank" rel="noopener">고용 양호해도 물가가 중요</a></div>
+          <div class="sub">메리츠증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/market/38441" target="_blank" rel="noopener">미국 크레딧 시장에서 하이퍼스케일러의 부담은 얼마나 될까</a></div>
+          <div class="sub">메리츠증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/market/38440" target="_blank" rel="noopener">성장성 검증 국면: 2018 년이 남긴 단서</a></div>
+          <div class="sub">메리츠증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/market/38439" target="_blank" rel="noopener">미국 추가 긴축 우려, 신중한 접근 필요</a></div>
+          <div class="sub">메리츠증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/market/38438" target="_blank" rel="noopener">Daily Market Digest (12월 8일)</a></div>
+          <div class="sub">신한투자증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/market/38437" target="_blank" rel="noopener">유안타 AI 미국 주식시장 마감 시황 (26.12.08)</a></div>
+          <div class="sub">유안타증권 · 2026-12-08</div></li>
+      
+      </ul>
+    </details>
+    
+    <details><summary>국내 경제분석 리포트 4건 (네이버 리서치)</summary>
+      <ul class="list">
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/economy/14116" target="_blank" rel="noopener">1,200원대로 달려가고 있는 달러-원 환율</a></div>
+          <div class="sub">iM증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/economy/14115" target="_blank" rel="noopener">12/08, Kiwoom Morning Letter</a></div>
+          <div class="sub">키움증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/economy/14114" target="_blank" rel="noopener">(Macro Snapshot) 미국 예산안 협상, 중동 리스크의 변곡점 될까</a></div>
+          <div class="sub">키움증권 · 2026-12-08</div></li>
+      
+        <li><div class="tt"><a href="https://m.stock.naver.com/research/economy/14113" target="_blank" rel="noopener">미국 임시예산 만료 임박, 고개를 드는 재정 리스크</a></div>
+          <div class="sub">신한투자증권 · 2026-12-08</div></li>
+      
+      </ul>
+    </details>
+    
+  </section>
+  
+
+  <section class="card" id="news">
+    <h2>📰 주요 뉴스</h2>
+    
+    <ul class="list">
+      
+      <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE50cmh3NjNhSHRuN2hDbzl1SUt1T2gtcDgzVjhha1BFa3BXR3FrUHM3VTlpbXQ2dlBHdC14N3R4QW9WOGRrNkN1bmJFTV8wWU9Vc0JjcS1TWkx5RTRENUZNVExaak52T2hKOUcwUnpDTEE?oc=5" target="_blank" rel="noopener">반도체를 비켜간 기술주 매수세…뉴욕 3대 지수 상승</a></div>
+        <div class="why">나스닥 반등을 반도체 업종 회복과 구분할 필요.</div>
+        <div class="sub">연합인포맥스</div></li>
+      
+      <li><div class="tt"><a href="https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html" target="_blank" rel="noopener">시놉시스·룰루레몬 등 미국 시간외 거래 주요 종목</a></div>
+        <div class="why">시놉시스 실적에 시간외 주가 +6.49%.</div>
+        <div class="sub">CNBC</div></li>
+      
+      <li><div class="tt"><a href="https://www.cnbc.com/2026/12/08/government-shutdown-congress.html" target="_blank" rel="noopener">미 의회, 임박한 연방정부 셧다운 막기 위해 협상</a></div>
+        <div class="why">연준 결정과 별개로 예산 협상이 시장 변수.</div>
+        <div class="sub">CNBC</div></li>
+      
+    </ul>
+    
+    
+    <details><summary>미국·글로벌 헤드라인 18건</summary>
+      <ul class="list">
+      
+        <li><div class="tt"><a href="https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html" target="_blank" rel="noopener">Dow gains 300 points to end three-day slide, aided by tech sector: Live updates</a></div>
+          <div class="sub">CNBC · 12/09 06:59</div></li>
+      
+        <li><div class="tt"><a href="https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html" target="_blank" rel="noopener">Nvidia&#39;s credit rating could be next casualty of Jensen Huang scandal</a></div>
+          <div class="sub">CNBC Markets · 12/09 06:57</div></li>
+      
+        <li><div class="tt"><a href="https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories" target="_blank" rel="noopener">Has inflation peaked? This bond giant says yes.</a></div>
+          <div class="sub">MarketWatch · 12/09 06:56</div></li>
+      
+        <li><div class="tt"><a href="https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html" target="_blank" rel="noopener">Chinese CEO charged with conspiracy to divert Nvidia tech to China</a></div>
+          <div class="sub">CNBC · 12/09 06:54</div></li>
+      
+        <li><div class="tt"><a href="https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main" target="_blank" rel="noopener">U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall</a></div>
+          <div class="sub">WSJ Markets · 12/09 06:53</div></li>
+      
+        <li><div class="tt"><a href="https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html" target="_blank" rel="noopener">Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns</a></div>
+          <div class="sub">CNBC · 12/09 06:49</div></li>
+      
+        <li><div class="tt"><a href="https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html" target="_blank" rel="noopener">Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys &amp; more</a></div>
+          <div class="sub">CNBC · 12/09 06:47</div></li>
+      
+        <li><div class="tt"><a href="https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main" target="_blank" rel="noopener">U.S. Stocks Up Ahead of Fed Decision</a></div>
+          <div class="sub">WSJ Markets · 12/09 06:46</div></li>
+      
+        <li><div class="tt"><a href="https://www.cnbc.com/2026/12/08/government-shutdown-congress.html" target="_blank" rel="noopener">Congress scrambles to avoid government shutdown looming days away</a></div>
+          <div class="sub">CNBC · 12/09 06:38</div></li>
+      
+        <li><div class="tt"><a href="https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main" target="_blank" rel="noopener">Markets Waver As Fed Decision Looms</a></div>
+          <div class="sub">WSJ Markets · 12/09 06:37</div></li>
+      
+        <li><div class="tt"><a href="https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html" target="_blank" rel="noopener">Lululemon says it will exit footwear category, reports declining sales</a></div>
+          <div class="sub">CNBC · 12/09 06:36</div></li>
+      
+        <li><div class="tt"><a href="https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories" target="_blank" rel="noopener">I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?</a></div>
+          <div class="sub">MarketWatch · 12/09 06:30</div></li>
+      
+        <li><div class="tt"><a href="https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories" target="_blank" rel="noopener">Aside from tech, U.S. stocks are actually holding up this quarter</a></div>
+          <div class="sub">MarketWatch · 12/09 06:26</div></li>
+      
+        <li><div class="tt"><a href="https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-await-fed-policy-signals-9c6d9877?mod=rss_markets_main" target="_blank" rel="noopener">Comex Gold Settles 0.34% Higher at $3771.10</a></div>
+          <div class="sub">WSJ Markets · 12/09 06:24</div></li>
+      
+        <li><div class="tt"><a href="https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories" target="_blank" rel="noopener">My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?</a></div>
+          <div class="sub">MarketWatch · 12/09 06:15</div></li>
+      
+        <li><div class="tt"><a href="https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main" target="_blank" rel="noopener">Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself</a></div>
+          <div class="sub">WSJ Markets · 12/09 05:58</div></li>
+      
+        <li><div class="tt"><a href="https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html" target="_blank" rel="noopener">Battered in the AI sell-off: The data center buildout is only half the story for this stock</a></div>
+          <div class="sub">CNBC Markets · 12/09 05:54</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM25pYlpVWnlqRG9ES0hRQy1fLW5xdktpeUxVZFNWQ1VxX3Y3SHE1SWZhYlUyVzZ3NklwWmNWbjJOZTZEcjl1NE1GVkJzOUwwekZSVEt1dWsxbFpzX29RckE1alFhemt6NnFXVF9YbXdJcmtDa0ZiNGUyeGswTTNjcEtGRHdILTRjczZIRW1TUnZIbm0tTnUtaDRNdGFrUzc0UFQtbXhXSkJDdThSTzdicmJmQ3lXVlJhMmFfWGVNUkRxSFVLM1p6cg?oc=5" target="_blank" rel="noopener">Wells Fargo Investment Institute Sees Earnings Driving Stock Market Gains in 2027</a></div>
+          <div class="sub">Bloomberg.com · 12/09 05:47</div></li>
+      
+      </ul>
+    </details>
+    
+    <details><summary>국내 헤드라인 18건</summary>
+      <ul class="list">
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mX3FuRVFYVDhyQWdfcXZ3cktHd0VXSTZ4VlpjUTZpZGRvMml0V3Q5S1J3dG85UW0yUlFyR0c2MVBGTkFob0ZYdWJmUGt1OHlNV1gzeFVEazh5ZHlpdnQyT2RBWUU2Y1lU0gFuQVVfeXFMT1NjcHJyZm9wWEVFd0lkVzZKdG0xSklsaVJQc012d2tKMTNTTHdOeWs3S29mbTkwUWhlUENGekV0NmVXMXV3VzZyQmp1VUhsS19Eaks4eXhsVGNEcEt5QWhMOFBBTkZtVERUczZlbXc?oc=5" target="_blank" rel="noopener">3거래일 만에 숨 고른 증시…저가매수에 기술주 반짝[뉴욕마감]</a></div>
+          <div class="sub">머니투데이 · 12/09 06:53</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FTzEyd0VJTkFzdHlXOEpSRzhsMk44LVBGLWd2OXdkd1J6Wk1IU2RCNVhULTh1OElMcG9idmZtcjZjRTc0aldoRlpJaU5DcFlTaXdpa3hHblk4ZkZQOGFZNg?oc=5" target="_blank" rel="noopener">뉴욕증시, 기술주 강세에 반등 마감…나스닥 0.8%↑</a></div>
+          <div class="sub">증권일보 · 12/09 06:53</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaWl0STBMZVFsakgyM0FmQmxPelRib1F2U2JYMmkyX3FIeWFhY19UeGFISTEyMWFNakZ6YnlZQU9oaVVib1hDbnA4NG5URTFLdmp2cllCeVRlZkZJcWMzM3VwNFhSdzA?oc=5" target="_blank" rel="noopener">[글로벌증시] 기술주 반등에 뉴욕증시 3대 지수 일제 상승</a></div>
+          <div class="sub">연합뉴스TV · 12/09 06:52</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hLU1idUc3RXhRbHZOenoyZS1ZYXZLd1pvcUhVeVZKZ0VRTElwZHczUW9RS0JZckp0QWFaWWZSTDdEUGRIUGV4WmJxZ3JsNFlOR1FqbDhkZ0FRUQ?oc=5" target="_blank" rel="noopener">뉴욕증시 사흘 만에 반등…MS 4% 상승 [월가 업&amp;다운]</a></div>
+          <div class="sub">한국경제 · 12/09 06:49</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE05ZWxpRlFVd2RhckJOUVZxcV9mZy1sbEVrTmJTU2J1cXFXOFEwVkFIcnROSE9ZZUs3T201LWlSV2ljTDdFM0l0MUdsaGhienBCVTJ0WXB3cEdtT2txUnl6TUJEWXc3NlFNWjhpeQ?oc=5" target="_blank" rel="noopener">뉴욕증시, 기술주 반등에 3대 지수 상승…연준 금리 결정 주목</a></div>
+          <div class="sub">뉴시안 · 12/09 06:46</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLcE1Ha0JtLUV3MHpfbUxfN0xDVUJ3dnhYMmtJRGk3ZGJPRlNtQnRQMUVHNjl4U3dVX0g2N3B5c1ZSVjlNSWFsX21PWm9KRFNGQUpQbUFRVmItWUU?oc=5" target="_blank" rel="noopener">뉴욕증시, 기술주 강세에 일제히 상승…나스닥 0.8%↑</a></div>
+          <div class="sub">KBS 뉴스 · 12/09 06:41</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ETWJfSXBFMWRYVUFqRkd2RjFqTlY3M2hnc2JmWDZfcmE4S21td0t1M0VVbTNsM2lVZHl3dl90Q1U3Ni1RMU1FSVAweXNpUmt5dFVWRngzZm4tNjZO?oc=5" target="_blank" rel="noopener">뉴욕증시, 연준 회의 결과 주목하며 상승 마감…나스닥 0.84%↑</a></div>
+          <div class="sub">뉴스핌 · 12/09 06:36</div></li>
+      
+        <li><div class="tt"><a href="https://www.yna.co.kr/view/AKR20261208175100002" target="_blank" rel="noopener">인터넷은행 1인당 생산성, 5대 은행의 1.5배…격차는 축소</a></div>
+          <div class="sub">연합뉴스 · 12/09 06:33</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVzRRUXY4cVc0NGJ3bjJSY3V6SFc3ZUFxcGI0Z000TUdWczVuek8xUFdrWmpBMDlRWTFTRDVhNzY4ZV9qc0VOSnhTZFg1M2NzY2tXb2FBb0xBUzFYNGduTFlBUlIzR05SYmNfZVo4Q24wRnVOY1BGcGwwTzZwQm5JeDlHLWk?oc=5" target="_blank" rel="noopener">[뉴욕증시] 팔란티어·마이크로소프트 강세에 3대 지수 일제히 상승 마감</a></div>
+          <div class="sub">글로벌이코노믹 · 12/09 06:30</div></li>
+      
+        <li><div class="tt"><a href="https://www.mk.co.kr/news/business/12228974" target="_blank" rel="noopener">“그날의 공포, 40% 반등으로 극복” … 지주사가 일으켜 세운 코스피</a></div>
+          <div class="sub">매일경제 · 12/09 06:30</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE50cmh3NjNhSHRuN2hDbzl1SUt1T2gtcDgzVjhha1BFa3BXR3FrUHM3VTlpbXQ2dlBHdC14N3R4QW9WOGRrNkN1bmJFTV8wYU9Vc0JjcS1TWkx5RTRENUZNVExaak52T2hKOUcwUnpDTEE?oc=5" target="_blank" rel="noopener">[뉴욕증시] 반도체 비껴간 기술주 매수세…3대 지수 동반 강세 마감</a></div>
+          <div class="sub">연합인포맥스 · 12/09 06:27</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xMUhlSkFJVkdCcnhLeFB3Z2dBRFk5eHhYUVFnaDdrQlNnYTNGRnE0U0RYRVdwXzh2Q3hIZng2d3JZZko0MmNCNy0zSkU2SXRleGFOZE83MEFOZw?oc=5" target="_blank" rel="noopener">[뉴욕증시] 기술주, 나흘 만에 반등…엔비디아, 5일 연속 하락</a></div>
+          <div class="sub">파이낸셜뉴스 · 12/09 06:23</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xN0pnUTEzTldfcjVfN2RiTUJxNWEwUUNqbUUza2JScXpmOWN4Q2h2aFBGckFIM1kybEtGTFdQdzdSNW5TTFdXSVhpMkkwZFVSOGEyQXVOTTVqS3g3TmFaTA?oc=5" target="_blank" rel="noopener">[속보]뉴욕증시, 기술주 강세에 일제히 상승 마감</a></div>
+          <div class="sub">아시아경제 · 12/09 06:13</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5vRzJvblU0c0FwRExoREZEMlNISlpCRm9KWlRVRGd0bXIzVVkyS2NmbThtWUFqRjNra0I4NFh4YXU1eHFlVTJFal9mRlhOQ2xKai1CT0VXMUNvVVpWQXk1ZUJickl3Sm9OU3NQQTQxYw?oc=5" target="_blank" rel="noopener">[서울데이터랩] 미국 증시, 기술주 강세에 상승 마감…나스닥 0.84%·다우 0.63%</a></div>
+          <div class="sub">서울신문 · 12/09 06:13</div></li>
+      
+        <li><div class="tt"><a href="https://www.yna.co.kr/view/AKR20261208171000002" target="_blank" rel="noopener">양자컴퓨터 보안 위협에 은행권도 비상…양자내성암호 도입 준비</a></div>
+          <div class="sub">연합뉴스 · 12/09 06:11</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1MVGdYTjVOSmtNX3lFNDQtRGZiWGxONHROcHhYaEJuWVQ0bEZncHVSTHJuVF9qM0dLUmNCamRiQkJSYktlTGZ5NzYwZHVvY1JXN2MyNDFOMEVBWWk5R1FSSEtSY3dtYXNCdUhMaFpjQXk?oc=5" target="_blank" rel="noopener">[뉴욕증시-1보] 반도체 비껴간 매수세…3대 지수 동반 강세 마감</a></div>
+          <div class="sub">연합인포맥스 · 12/09 06:08</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtVzNneUFPUFhEQ2VNRkdjZ2VndnRtN0N6a3dRbnl4YlJnWW55bXJQc0V0US1yVHZPaUY0emI4SVJZZnNLUUxpNU9adGJBa3g1aE5wTw?oc=5" target="_blank" rel="noopener">[속보] 뉴욕증시, 기술주 반등에 상승 마감⋯나스닥 0.84%↑</a></div>
+          <div class="sub">이투데이 · 12/09 06:06</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zRTRKZm9nVTRRSzQybXlkUy1JTVVEUkRxTUFKdVZ1YkxycWl4eE92VURaQlQ4V0gwTXUyR3czenN2Q3A4clFUR2x1TkdoU0NCS3JrVFJ3X3M1ZGvSAWBBVV95cUxOR3RFbEw1TERPU2tKSWstY0RuRlZSVWp6NDd5Tlc1ZnVpWFM2N3lua2tUYUNOeV92UEpPV1dkVmJ0Skg2ODFnNmhPRU9RNVRZQ3JhQ2tWN1ZYcnlycHdlNGs?oc=5" target="_blank" rel="noopener">[코스피·코스닥 전 거래일(8일) 주요공시]</a></div>
+          <div class="sub">연합뉴스 · 12/09 06:05</div></li>
+      
+      </ul>
+    </details>
+    
+    <details><summary>애널리스트 관련 헤드라인 12건</summary>
+      <ul class="list">
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHV5T1FycUN2ODFLWU4xY2RseXhjOUhBSTlNTU9XWUxaRjVKUGd2bnNpdVlMNm50WmJ3VDdnLXY2ckZtZDdFUXY5VEx6TkstVzVmUUozWmo5Smd3UkJaV2wzempWdVVTWHRTVmE5cHNHVFRYVVl5dEZsWXJrRVFOQjd3R0RHakRVMWQwYTdYa2lreUNjOHJPVnpkbW1KWld2dDVyMXRCWmN2d2c?oc=5" target="_blank" rel="noopener">Citi Revises Oracle Stock Price Target for 2027</a></div>
+          <div class="sub">TradingView · 12/09 05:03</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNGwzMTZqZmh3b1pXd3YtbmlfMHU3M3FkTlpJM2xiajA4aHl0aVdZZVg0bmZHeTdWUnU1ekt5ZlpIYWZSdjR1dHlkZDZwLWZCaUJZRkxNZjNTalFEd08zbXZTSmMzaXJyY3dzV3BfeTdNTkhHcHFGRHhXOA?oc=5" target="_blank" rel="noopener">Ingersoll Rand Trades Near Buy Point As Analysts Offer Bullish Views</a></div>
+          <div class="sub">Investor&#39;s Business Daily · 12/09 04:59</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmlhOW1Ub0lyMlVhRm9MNi1pSjBSOXF5a3FMYXdtQjBqSVpUS2VRdWdVbUlIcFhfZnFaMEkwUE95VDhmQW5YaGVQaWZ1djNjcFFrSmJpTFVXaXFDbHdNVjJxdDR6TktNMWFEUXdVZVE4aTlZNjQ0TVhsam9rYWk2XzcwZU5pM09KeENtaVhtTEFBVmZ0S2RKdEFuUnRsTnRENGxsMUZYbHdXTDh1TmdSOVdzSWRoam8zOXUza09Db1R0dTkweHRXRU9aUEY0WHI5b1AyNWpKaTNnUm8?oc=5" target="_blank" rel="noopener">Leidos Holdings, Inc. Stock 12‑Month Price Target Raised to $149.53, Implies 8% Upside</a></div>
+          <div class="sub">TradingView · 12/09 04:20</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ2dfX1BUNTJaQm9EdjhHcVRaM1BvY0t3eUowTW9RZm9DejlkYTFwMWplanZUVjZSSG1uRUVmMk5fckhJTVJFREFsc2M3VG0xNFhaMkZJbXNUM2JxUm16OW9qVUFZMnNLd21HXy05RmRZaWVyclBSOVpxbFVTVnlRMjFoU2t5VVR6bFI4d2otSjliMHF2OXlNSWRVSHdUU2tiTVNwRTZ3?oc=5" target="_blank" rel="noopener">Rocket Companies upgraded by Analyst with a new price target</a></div>
+          <div class="sub">Quantisnow · 12/09 03:25</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcEx1UFRMZ3VWTDNnRGsxa0RSS0FJaVhXQ3gwZThUTExNX0JCNmdJYUJCZzByVlNLWVd2TEJBWmNrWDc2aFp4X09VdllCdnhON0hpQ254blhnalNtd1pCTC15Um43SGFUUmRLMGtiMFlMeU1PeURpNmdxMFRLR2puNl9XQ3BnX0Q2R2J0Nmx5RjVHWnQyRGRKRTgtV1BSeUljS1FiOFd2YnBnaHZkX1B1WHA3ejZlZGZ6REF5MFh1cHFWbEJwdEZkQ0FULTVCNC13T2hrS3V5cw?oc=5" target="_blank" rel="noopener">BlackRock, Inc. Stock 12‑Month Price Target Raised to $1,389.39, Implies 23% Upside</a></div>
+          <div class="sub">TradingView · 12/09 01:20</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaXUxb1pydzRCVmpBOG5DazByTi1xYkFKQWVSNmlLRVBmWHRVSnZZT1ViNkJzOEJNSDZYTUVvTGRpSDVYbFFnZG9jRS1OT21WVE9KR0pNcDE1R0lISnh0UG5ST0NUOGJxOXRJZ0NnLXJYYnJkbURFTFdyeWdPdTFSZEI0dXZoVHFrUm56c3ZmYlE0TWE1LTVzQ0hQd0FwamNSSHJZMWo4eEk4NEFEcEltWnV5NFFLWHZfM1Q5d19WTkFWT1l6d2J1dlBOTUlPQUdoMldIYXQ3Z2Y?oc=5" target="_blank" rel="noopener">Coinbase Global, Inc. Stock 12‑Month Price Target Cut to $175.83, Implies 78% Upside</a></div>
+          <div class="sub">TradingView · 12/09 01:20</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeTJYV2F3WGtQN01QNjRBcjdiM1NueE5EcGhtQnVRemV5U3BsSEx3TGhiZ1pmZjZoNHR1d2F6Z1V1bVREZGlUaEpHX1Q3b1JxUUNTUGJ6SExtRl9ScnpVRmo3Z3QzLXdkcnR6NzJQdzdkeEludkZyWG1KTS1lMnZ4OExMaF9hVFRQQlA5aFM5eHBQNlRRYzJJb1h2VXdMdmpPeHRHeTE5ci0taXljamFLZkpyNlNLMWlMdXM3TGxMQWlBZm4xY0ZBakgta0M1S0dFTnJadHpB?oc=5" target="_blank" rel="noopener">AptarGroup, Inc. Stock 12‑Month Price Target Raised to $165.43, Implies 16% Upside</a></div>
+          <div class="sub">TradingView · 12/09 01:20</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX1VNTWxzQ2NjaGFOaWZ2WlJUWDVjcWJyYndCLWlNbEZKOG5HdUhNbDc1NE1RREptUy12Y1VEODRMZzJxYUpPTHQzX0VIdFNPZHpWYWVGTDJ1WmpjRVM4bFR4MmxaZkhDV2dDQ1dYZWh0eG9mRXA3ak1VR1FDekNEVWRvdU1GUW40TFRnM0NEOFNkdDlfX3VIcE5QTEU2REQ4ZV8wRmtYNlpUbkRzZExGczlKV1V0X0J5N0lLazByejh5OFRZek1CRTNvTk0wcldQTk1mMUZrYw?oc=5" target="_blank" rel="noopener">Crown Holdings, Inc. Stock 12‑Month Price Target Raised to $137, Implies 10% Upside</a></div>
+          <div class="sub">TradingView · 12/09 01:20</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWTVkTXJmTjBMQ0lIRkNFdjlmOWdLaklPU25PdUtQdkpDVUkta3BIa2FaeFplc2tHdjZEX3gySzlpMzBpNHZsOUczNDFxdUZ0QVBfWmNJNENpd0hGU0tvNWxrUHZPSjRWRkItbVFVb3ZyWVQ1OFQ2cFNkeVVzLW9MNlRxTEhvZmlmU3lGel9BaHJfY296UDJpSWNMcV91SUN1cnZYaE1TS29GSGYtS3dpeC1GOURkWnZKUHhlbTc4c3dCOTM5OVpWWlh6LWxYcGZMTWQzejdTQ0JZQVE?oc=5" target="_blank" rel="noopener">Virtu Financial, Inc. Stock 12‑Month Price Target Raised to $72.29, Implies 22% Upside</a></div>
+          <div class="sub">TradingView · 12/09 01:20</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnk5YXBuMjhsY19SLS1JX0hmSk5iR2s3RGw5bnZITkN1S3RkQk1WQUROMG9fZFVlRlJvNGZyUFFTX0xtOFZhSlhzamtoU01HWVVLbXlQYXc0NjUwZHVRa19OWjNUc1YyMFFNMWhNcWhPS3p4UU9iTDFzSFFyeThwZUk2LS0yYTFnMHRyYjhKN1RobWVrelg2MDlVSQ?oc=5" target="_blank" rel="noopener">Lyft Stock Draws Mixed Analyst Reactions — Morgan Stanley Raises Price Target, MoffettNathanson Downgrades Shares To ‘Sell’</a></div>
+          <div class="sub">Yahoo Finance · 12/09 00:14</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGZzdExmOUFsMDVua1VBWnpxeEdlWWFpbjJIWFBDWUJQLTdpc2l3THQ2cDV0TTZKYTZuZ01hTU5INmpCZWNWblYzQi1FTDZxX3ZTQThoWVIwT002TkFJVzJVS25xcHpaY256clZSOV8yWGFmTDlZVVFoR1NJVm1uc3pkTUdlcFA4a1hTWEh4NWJWa0FrQkpySVpaMF9DYWJpeXc5TFZIdjVPYVFzeUh6MFB1Wk83UXVLZFY3VHJuNER4bkhvOVB4R21OeUswOHJaUE00?oc=5" target="_blank" rel="noopener">Wall Street analyst resets Micron stock price target as a new concern emerges</a></div>
+          <div class="sub">TradingView · 12/09 00:02</div></li>
+      
+        <li><div class="tt"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3BpTkpHUzMxTWpFQXdodUdxS21OajBGYjNTZWlzWlRhNGx6clQxZVluSGJ1U1RDWDhuZVFZdGhoUUl6Y2dJb1B3VlZJVmdIVDE3ZjlfYWdxZXBaWExNbWphZlZQQVM5NkdzN1hwUVBRc2VPN1lUTE9SZjlxaDZyQlRDYVFXd3JQZ2NyaFJIejZac215bEJ6RGJyZmRUaXA2OFNqNmtB?oc=5" target="_blank" rel="noopener">Wall Street analyst delivers a troubling $100 price target for Oracle ahead of earnings</a></div>
+          <div class="sub">Yahoo Finance · 12/08 23:57</div></li>
+      
+      </ul>
+    </details>
+    
+  </section>
+
+  
+  <section class="card" id="schedule">
+    <h2>🗓️ 일정</h2>
+    
+    <h3 style="margin-top:0">경제지표·이벤트 (KST)</h3>
+    <ul class="list">
+      
+      <li><div class="tt"><span class="pill ">23:30</span>🇺🇸 미국 Treasury Sec Bessent Speaks</div>
+        <div class="sub">12/08 · 중요도 중간</div></li>
+      
+      <li><div class="tt"><span class="pill up">04:00</span>🇺🇸 미국 Federal Funds Rate</div>
+        <div class="sub">12/10 · 중요도 높음 · 예상 4.25% · 이전 4.00%</div></li>
+      
+      <li><div class="tt"><span class="pill up">04:00</span>🇺🇸 미국 FOMC Economic Projections</div>
+        <div class="sub">12/10 · 중요도 높음</div></li>
+      
+      <li><div class="tt"><span class="pill up">04:00</span>🇺🇸 미국 FOMC Statement</div>
+        <div class="sub">12/10 · 중요도 높음</div></li>
+      
+      <li><div class="tt"><span class="pill up">04:30</span>🇺🇸 미국 FOMC Press Conference</div>
+        <div class="sub">12/10 · 중요도 높음</div></li>
+      
+    </ul>
+    
+    
+    <h3>어젯밤 장 마감 후 실적 (미국)</h3>
+    <ul class="list">
+      
+      <li><div class="tt">BHP <span style="font-weight:500">BHP Group Limited</span></div>
+        <div class="sub"><span class="pill">시간미정</span>시총 $192.6B · EPS 예상 - · <span class="down">시간외 ▼0.00%</span></div></li>
+      
+      <li><div class="tt">SNPS <span style="font-weight:500">Synopsys, Inc.</span></div>
+        <div class="sub"><span class="pill">장후</span>시총 $76.6B · EPS 예상 $3.09 · <span class="up">시간외 ▲6.49%</span></div></li>
+      
+      <li><div class="tt">CASY <span style="font-weight:500">Caseys General Stores, Inc.</span></div>
+        <div class="sub"><span class="pill">장후</span>시총 $26.6B · EPS 예상 $5.78 · <span class="down">시간외 ▼0.84%</span></div></li>
+      
+    </ul>
+    
+    <h3>다음 미국 세션 실적 예정</h3>
+    <ul class="list">
+      
+      <li><div class="tt">AVGO <span style="font-weight:500">Broadcom Inc.</span></div>
+        <div class="sub"><span class="pill">장후</span>시총 $1480.9B · EPS 예상 $3.45</div></li>
+      
+      <li><div class="tt">ADBE <span style="font-weight:500">Adobe Inc.</span></div>
+        <div class="sub"><span class="pill">장후</span>시총 $83.6B · EPS 예상 $5.11</div></li>
+      
+    </ul>
+    
+  </section>
+  
+
+  
+  <section class="card" id="watch">
+    <h2>👀 체크포인트</h2>
+    <ul class="list watch">
+      <li><span class="tm">04:00</span><div>12월 10일 FOMC 금리·성명·점도표 (상단 예상 4.25%)</div></li><li><span class="tm">04:30</span><div>12월 10일 연준 의장 기자회견 — 추가 인상 가능성</div></li><li><span class="tm">내일</span><div>12월 10일 아침(미국 9일 장후) 브로드컴·어도비 실적</div></li>
+    </ul>
+  </section>
+  
+
+  <a class="btn" href="../../">📚 지난 브리프 모아보기</a>
+
+  <footer class="foot">
+    본 페이지는 AI가 공개 데이터(Yahoo Finance, 네이버페이 증권, ForexFactory, Nasdaq, 각 언론 RSS)를 자동 수집·요약한 참고 자료이며 투자 권유가 아닙니다. 시세는 지연·오류가 있을 수 있으니 매매 전 원문과 시세를 확인하세요.
+    
+    <div style="margin-top:8px">생성 2026.12.09(수) 07:00 KST · run 20261209-morning</div>
+  </footer>
+</main>
+</body>
+</html>
